@@ -1,0 +1,12 @@
+# Original dataset and local database (not the dashboard aggregates)
+/data/
+*.duckdb
+*.duckdb.wal
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+.streamlit/secrets.toml
