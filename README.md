@@ -2,6 +2,8 @@
 
 An independent data science portfolio project examining livestream engagement, creator performance, and viewer retention using the KuaiLive research dataset from Kuaishou. This is not TikTok platform data and is not affiliated with TikTok or Kuaishou.
 
+**[Launch the interactive LIVE Analytics dashboard](https://live-engagement-analytics.streamlit.app/)**
+
 ## Executive summary
 
 Analyzed **4,909,515 viewing events**, **23,772 sampled viewers**, and **375,837 recorded likes and comments** over May 5–25, 2025 (21 days). Used DuckDB SQL, Python, statistical testing, and interactive visualizations to explore four product analytics questions.
