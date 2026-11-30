@@ -1,0 +1,4 @@
+category,viewing_events,unique_viewers,avg_watch_seconds,median_watch_seconds,total_watch_hours,early_exit_percentage
+game,78675,9180,163.61,8.93,3575.56,41.43
+shop,446952,15114,122.44,5.1,15201.41,49.62
+other,4383888,23599,77.05,4.04,93822.69,54.57

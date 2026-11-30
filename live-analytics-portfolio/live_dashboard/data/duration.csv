@@ -1,0 +1,6 @@
+broadcast_duration,streams,viewing_events,avg_watch_seconds,median_watch_seconds,early_exit_percentage
+Under 30 min,176418,256179,29.07,3.21,60.03
+30-60 min,257810,460230,47.85,3.61,57.27
+1-2 hours,596676,1296922,70.84,3.94,55.13
+2-4 hours,645736,1909059,97.84,4.44,52.41
+4+ hours,235525,987125,98.5,4.51,52.05
